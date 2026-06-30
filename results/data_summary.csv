@@ -1,0 +1,13 @@
+,0
+total_rows,125973.0
+duplicate_occurrences,16.0
+unique_patterns,125957.0
+repeated_patterns,15.0
+rows_in_repeated_groups,31.0
+conflicting_patterns,7.0
+rows_in_conflicting_patterns,14.0
+attack_rate_train,0.4654171925730117
+attack_rate_test,0.5692423704755145
+missing_values,0.0
+n_services,70.0
+n_protocols,3.0

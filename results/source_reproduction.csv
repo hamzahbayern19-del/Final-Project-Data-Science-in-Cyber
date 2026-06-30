@@ -1,0 +1,10 @@
+,0
+source_accuracy,0.7664567068843151
+source_precision_normal_positive,0.654054054054054
+source_recall_normal_positive,0.9718875502008032
+source_f1_normal_positive,0.7819063004846527
+corrected_attack_precision,0.9663544491003204
+corrected_attack_recall,0.6110028831917712
+corrected_attack_f1,0.748651358189717
+corrected_attack_roc_auc,0.963597857293422
+corrected_attack_pr_auc,0.9657580177928424

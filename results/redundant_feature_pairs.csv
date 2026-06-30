@@ -1,0 +1,14 @@
+feature_a,feature_b,spearman_r
+serror_rate,srv_serror_rate,0.9731190094956351
+rerror_rate,srv_rerror_rate,0.9657771211006149
+srv_serror_rate,dst_host_srv_serror_rate,0.9423316791280739
+serror_rate,dst_host_serror_rate,0.9359431601771305
+serror_rate,dst_host_srv_serror_rate,0.9216629560743275
+same_srv_rate,diff_srv_rate,-0.9204307609677871
+dst_host_serror_rate,dst_host_srv_serror_rate,0.9194903006261901
+dst_host_srv_count,dst_host_same_srv_rate,0.9193227712278704
+srv_serror_rate,dst_host_serror_rate,0.918676387662938
+dst_host_same_srv_rate,dst_host_diff_srv_rate,-0.8989544560635907
+srv_rerror_rate,dst_host_srv_rerror_rate,0.893986006547678
+rerror_rate,dst_host_srv_rerror_rate,0.883991812606985
+dst_host_rerror_rate,dst_host_srv_rerror_rate,0.8804073660744168
