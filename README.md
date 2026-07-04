@@ -64,5 +64,5 @@ The written report is at `report/project_report.md` (export to PDF for submissio
 
 Individual course project — Data Science in Cyber, University of Haifa.
 
-**Student:** Maya Levy  
+**Student:** Hamzah Hussein  
 **Submission deadline:** Friday, July 10, 2026, 23:59.

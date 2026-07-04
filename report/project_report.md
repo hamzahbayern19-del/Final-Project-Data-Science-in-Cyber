@@ -1,7 +1,7 @@
 # Final Project Report: Critical Evaluation of Network Intrusion Detection
 
 **Course:** Data Science in Cyber — Dr. Uri Itai  
-**Student:** Maya Levy  
+**Student:** Hamzah Hussein  
 **Date:** June 2026
 
 ---
